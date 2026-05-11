@@ -1,0 +1,14 @@
+{
+  "name": "offers-crappy",
+  "version": "0.1.0",
+  "description": "Scraper configurable para consultar precios y ofertas en ecommerce colombianos.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "search": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

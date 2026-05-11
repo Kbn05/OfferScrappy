@@ -1,0 +1,5 @@
+{
+  "queries": ["monitores", "consolas"],
+  "sources": ["mercadolibre", "alkosto", "exito", "enjoyvideogames", "videogamermedellin"],
+  "maxResults": 10
+}
